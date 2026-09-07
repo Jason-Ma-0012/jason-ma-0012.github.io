@@ -132,6 +132,20 @@ const CooperationProjectList = [
       </>
     ),
   },
+  {
+    title: "IVNIT(이브닛) - 'Chrome' Official MV",
+    imagePath: '',
+    videoPath: '',
+    onlineVideoPath: "https://www.youtube.com/embed/i3f9Jz6qNII",
+    mediaWidth: '8',
+    mediaHeight: '500',
+    textWidth: '4',
+    description: (
+      <>
+        @IVNIT
+      </>
+    ),
+  },
 ];
 
 function ShowImageOrVideo({ imagePath, videoPath, onlineVideoPath, mediaWidth, mediaHeight, link }) {
