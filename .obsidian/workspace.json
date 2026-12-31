@@ -13,33 +13,36 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/Reference/ProjectAndEditorSettings.md",
+                "file": "i18n/en/docusaurus-plugin-content-docs/current/Reference/BuiltinPlugins.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ProjectAndEditorSettings"
+              "title": "BuiltinPlugins"
             }
           },
           {
-            "id": "fe8a9e48fbe9be7b",
+            "id": "dd2c4f47c84e4a58",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "i18n/en/docusaurus-plugin-content-docs/current/Reference/ProjectAndEditorSettings.md",
+                "file": "docs/FAQ.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ProjectAndEditorSettings"
+              "title": "FAQ"
             }
           }
         ],
-        "currentTab": 1,
-        "stacked": true
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -59,7 +62,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -96,7 +101,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 400.5
+    "width": 335.3499450683594
   },
   "right": {
     "id": "6032dd1ff9d0a44a",
@@ -112,13 +117,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "i18n/en/docusaurus-plugin-content-docs/current/Reference/ProjectAndEditorSettings.md",
+                "file": "docs/FAQ.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "ProjectAndEditorSettings 的大纲"
+              "title": "大纲"
             }
           },
           {
@@ -149,57 +154,62 @@
               "icon": "lucide-tags",
               "title": "Tags"
             }
-          },
-          {
-            "id": "468eae19eea68aa6",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-view"
-            }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 283.5
+    "width": 291.91064453125
   },
   "left-ribbon": {
     "hiddenItems": {
+      "open-vscode:VS Code": false,
       "switcher:打开快速切换": false,
-      "templates:插入模板": false,
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
-      "open-vscode:VSCode": false,
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "fe8a9e48fbe9be7b",
+  "active": "dd2c4f47c84e4a58",
   "lastOpenFiles": [
+    "i18n/en/docusaurus-plugin-content-docs/current/Reference/ConsoleVariables.md",
+    "i18n/en/docusaurus-plugin-content-docs/current/Reference/BuiltinPlugins.md",
+    "Development/13_RuntimePainting.md",
+    "Development/12_WeatherAndLighting.md",
+    "Development/03_ObjectInteraction.md",
+    "Development/04_ToolsAndCleaning.md",
+    "Development/07_FurniturePlacement.md",
+    "Development/10_GM.md",
+    "Development/13_CleaningDust.md",
+    "Development/16_Level02ClutterAudio.md",
+    "Development/14_DecorationDust.md",
+    "Development/11_BuildAndVerification.md",
+    "Development/15_SunShafts.md",
+    "Development/01_BootstrapAndFlow.md",
+    "Development/02_PlayerAndInput.md",
+    "资产规范.md",
+    "assets/fonts/JetBrainsMono-Regular.ttf",
+    "assets/fonts/HarmonyOS_Sans.ttf",
+    "assets/fonts",
+    "assets/font/HarmonyOS_Sans.ttf",
+    "assets/font",
+    "assets/新建文件夹",
+    "assets/Pasted image 20261202205859.png",
+    "assets/Pasted image 20261201224722.png",
+    "BlueprintReference/evidence/t48500t37864t2839.tmp",
+    "Development/ProjectPaths.md",
     "docs/Reference/ProjectAndEditorSettings.md",
+    "docs/Reference/README.md",
+    "i18n/en/docusaurus-plugin-content-docs/current/Reference/ProjectAndEditorSettings.md",
     "docs/Tutorial/ControlTheShapeOfOutlines.md",
     "docs/Tutorial/ImportANewCharacter.md",
     "docs/Tutorial/ControlLightingOfCharactersAndScenes.md",
-    "i18n/en/docusaurus-plugin-content-docs/current/Reference/ProjectAndEditorSettings.md",
     "docs/Reference/MeshImportSettings.md",
     "docs/Reference/BuiltinPlugins.md",
     "docs/Reference/ConsoleVariables.md",
-    "docs/Reference/README.md",
-    "docs/GettingStarted/README.md",
-    "docs/GettingStarted/BuildEnginefromSourceCode.md",
-    "docs/MigrateToNewVersion/Latest.md",
     "node_modules/docusaurus-plugin-image-viewer/lib/viewer.js",
     "node_modules/docusaurus-plugin-image-viewer/lib/index.js",
     "node_modules/docusaurus-plugin-image-viewer/lib",
-    "node_modules/viewerjs/dist/viewer.min.js",
-    "node_modules/viewerjs/dist/viewer.js",
-    "node_modules/viewerjs/dist/viewer.min.css",
-    "node_modules/viewerjs/dist/viewer.esm.js",
-    "node_modules/viewerjs/dist/viewer.css",
-    "node_modules/viewerjs/dist/viewer.common.js",
-    "node_modules/viewerjs/dist",
     "build/img/undraw_docusaurus_tree.svg",
     "build/img/undraw_docusaurus_react.svg",
     "build/img/undraw_docusaurus_mountain.svg",
@@ -207,22 +217,6 @@
     "build/img/MooaToonSocialCard.png",
     "build/img/MooaToonLogo_64.png",
     "build/img/MooaToonLogo_128.png",
-    "build/img/MooaToonDemo_2023.3.28.png",
-    "build/img/MooaToon.png",
-    "build/img/docusaurus-social-card.jpg",
-    "i18n/en/docusaurus-plugin-content-docs/current/MigrateToNewVersion/Latest.md",
-    "i18n/en/docusaurus-plugin-content-docs/current/MigrateToNewVersion/5.4.md",
-    "i18n/en/docusaurus-plugin-content-docs/current/MigrateToNewVersion/5.5.md",
-    "docs/MigrateToNewVersion/5.4.md",
-    "docs/MigrateToNewVersion/5.5.md",
-    "docs/GettingStarted/UseWithExistingProjects.md",
-    "i18n/en/docusaurus-plugin-content-docs/current/GettingStarted/UseWithExistingProjects.md",
-    "i18n/en/docusaurus-plugin-content-docs/current/GettingStarted/BuildEnginefromSourceCode.md",
-    "i18n/en/docusaurus-plugin-content-docs/current/Tutorial/ControlTheShapeOfShadows.md",
-    "docs/Tutorial/ControlTheShapeOfShadows.md",
-    "i18n/en/docusaurus-plugin-content-docs/current/Tutorial/ControlLightShadowColorTransition.md",
-    "docs/Tutorial/ControlLightShadowColorTransition.md",
-    "docs/Tutorial/AddStylizedHairHighlights.md",
-    "i18n/en/docusaurus-plugin-content-docs/current/Tutorial/AddStylizedHairHighlights.md"
+    "build/img/MooaToonDemo_2023.3.28.png"
   ]
 }

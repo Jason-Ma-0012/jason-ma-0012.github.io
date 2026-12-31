@@ -1,8 +1,9 @@
 {
-  "openInNewTab": false,
+  "openInNewTab": true,
+  "previewTabs": true,
   "deduplicateTabs": true,
   "deduplicateAcrossTabGroups": true,
-  "newTabPlacement": "after-active",
+  "newTabPlacement": "afterActive",
   "newTabTabGroupPlacement": "same",
   "modClickBehavior": "tab",
   "openInSameTabOnModClick": false

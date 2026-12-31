@@ -1,16 +1,15 @@
 [
-  "settings-search",
   "file-explorer-note-count",
   "settings-profiles",
   "cycle-through-panes",
-  "obsidian-react-components",
-  "cm-chs-patch",
   "quick-explorer",
   "global-search-and-replace",
   "open-vscode",
-  "obsidian-git",
   "enhanced-image",
   "editor-width-slider",
   "open-tab-settings",
-  "obsidian-editor-shortcuts"
+  "obsidian-editor-shortcuts",
+  "local-fonts",
+  "obsidian-react-components",
+  "obsidian-git"
 ]

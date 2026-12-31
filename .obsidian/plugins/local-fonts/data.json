@@ -1,0 +1,64 @@
+{
+  "folder": "assets\\fonts",
+  "roles": {
+    "text": "HarmonyOS Sans",
+    "interface": "HarmonyOS Sans",
+    "monospace": "JetBrains Mono",
+    "headings": "HarmonyOS Sans",
+    "emoji": null
+  },
+  "hardOverride": true,
+  "cache": {
+    "version": 2,
+    "folder": "assets\\fonts",
+    "faces": [
+      {
+        "path": "assets/fonts/HarmonyOS_Sans.ttf",
+        "format": "ttf",
+        "size": 342076,
+        "mtime": 1754446752000,
+        "family": "HarmonyOS Sans",
+        "weight": 400,
+        "italic": false,
+        "colorFormats": [],
+        "scripts": [
+          "latin",
+          "cyrillic",
+          "greek",
+          "vietnamese",
+          "emoji"
+        ],
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 40,
+            "default": 400,
+            "max": 900
+          }
+        ],
+        "license": null,
+        "source": "name-table"
+      },
+      {
+        "path": "assets/fonts/JetBrainsMono-Regular.ttf",
+        "format": "ttf",
+        "size": 273900,
+        "mtime": 1673709601000,
+        "family": "JetBrains Mono",
+        "weight": 400,
+        "italic": false,
+        "colorFormats": [],
+        "scripts": [
+          "latin",
+          "cyrillic",
+          "greek",
+          "vietnamese",
+          "emoji"
+        ],
+        "axes": [],
+        "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+        "source": "name-table"
+      }
+    ]
+  }
+}

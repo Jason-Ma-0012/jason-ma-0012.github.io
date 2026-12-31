@@ -1,9 +1,11 @@
 {
-  "interfaceFontFamily": "Microsoft YaHei",
-  "textFontFamily": "Microsoft YaHei",
-  "monospaceFontFamily": "JetBrains Mono",
+  "interfaceFontFamily": "HarmonyOS Sans,Microsoft YaHei",
+  "textFontFamily": "HarmonyOS Sans,Microsoft YaHei",
+  "monospaceFontFamily": "JetBrains Mono,Consolas",
   "baseFontSize": 17,
   "baseFontSizeAction": true,
   "accentColor": "#ff8ac8",
-  "showRibbon": true
+  "showRibbon": false,
+  "showViewHeader": false,
+  "enabledCssSnippets": []
 }
