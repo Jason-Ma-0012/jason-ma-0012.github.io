@@ -1,5 +1,5 @@
 {
-  "folder": "assets\\fonts",
+  "folder": ".obsidian\\fonts",
   "roles": {
     "text": "HarmonyOS Sans",
     "interface": "HarmonyOS Sans",
@@ -10,10 +10,10 @@
   "hardOverride": true,
   "cache": {
     "version": 2,
-    "folder": "assets\\fonts",
+    "folder": ".obsidian\\fonts",
     "faces": [
       {
-        "path": "assets/fonts/HarmonyOS_Sans.ttf",
+        "path": ".obsidian/fonts/HarmonyOS_Sans.ttf",
         "format": "ttf",
         "size": 342076,
         "mtime": 1754446752000,
@@ -40,7 +40,7 @@
         "source": "name-table"
       },
       {
-        "path": "assets/fonts/JetBrainsMono-Regular.ttf",
+        "path": ".obsidian/fonts/JetBrainsMono-Regular.ttf",
         "format": "ttf",
         "size": 273900,
         "mtime": 1673709601000,
